@@ -5,6 +5,7 @@
       <button class="button" onclick="toggleblog('CryptoMyths')">Crypto Myths</button>
       <button class="button" onclick="toggleblog('CognitionSecurity')">Cognition Security</button>
       <button class="button" onclick="toggleblog('LookNotSee')">Looking without Seeing</button>
+      <button class="button" onclick="toggleblog('AI-Cognition')">AI and Cognition</button>
     </div>
 
  <div id="AITheApocalypse" class="content" style="display: block;">
@@ -18,16 +19,19 @@
   <div id="CognitionSecurity" class="content" style="display: none;">
   <iframe src="BlogEntries\CognitionSecurity.html" style="width:99%;height:100%" title="CognitionSecurity"></iframe>
 </div>  
-
+  
   <div id="LookNotSee" class="content" style="display: none;">
   <iframe src="BlogEntries\LookNotSee.html" style="width:99%;height:100%" title="LookNotSee"></iframe>
 </div>
+
+  <div id="AI-Cognition" class="content" style="display: none;">
+  <iframe src="BlogEntries\AI-Cognition.html" style="width:99%;height:100%" title="AI-Cognition"></iframe>
+</div>
   
- 
 <script>
 function toggleblog(id) {
     var div = document.getElementById(id);
-    var divs = ['AITheApocalypse','CryptoMyths', 'CognitionSecurity', 'LookNotSee'];
+    var divs = ['AITheApocalypse','CryptoMyths', 'CognitionSecurity', 'LookNotSee', 'AI-Cognition'];
     for (var i = 0; i < divs.length; i++) {
         if (div != document.getElementById(divs[i])) {
             document.getElementById(divs[i]).style.display = 'none';

@@ -1,3 +1,57 @@
+/* ── The 5 standard breakpoints for 2026 ───────────────── */
+
+@media (max-width: 640px) {
+  body {
+    background-color: rgb(128, 0, 0);
+  }
+}
+
+/* sm: 640px — large phones, small tablets in portrait */
+@media (min-width: 640px) {
+  body {
+    background-color: rgb(128, 113, 0);
+  }
+}
+
+/* md: 768px — tablets, large phones in landscape */
+@media (min-width: 768px) {
+  body {
+    background-color: rgb(204, 255, 0);
+  }
+}
+
+/* lg: 1024px — laptops, small desktops */
+@media (min-width: 1024px) {
+  body {
+    background-color: rgb(211, 211, 211);
+  }
+}
+
+/* xl: 1280px — standard desktop monitors */
+@media (min-width: 1280px) {
+  body {
+    background-color: teal;
+  }
+  .container {
+  display: grid;
+  grid-template-columns: repeat(12, [col-start] 1fr);
+  overflow: hidden;
+  gap: 10px;
+  grid-template-rows: 80px 600px 80px;
+  padding: 10px;  
+  }
+}
+
+/* 2xl: 1536px — wide and ultrawide monitors */
+@media (min-width: 1536px) {
+  body {
+    background-color: rgb(61, 47, 79);
+  }
+}
+
+
+
+
 html {
     font-family: "Lucida Sans", sans-serif;
 }

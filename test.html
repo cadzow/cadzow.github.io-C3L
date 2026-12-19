@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: white;
+      margin: 0;
+      padding: 40px 20px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    h1 {
+      font-size: clamp(2rem, 8vw, 6rem);
+      background: linear-gradient(90deg, #a855f7, #06b6d4, #f59e0b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+    p {
+      font-size: clamp(1rem, 2vw, 1.4rem);
+      max-width: 60ch;
+      line-height: 1.6;
+      text-align: center;
+      color: #cbd5e1;
+    }
+    .info {
+      margin-top: 30px;
+      padding: 14px 20px;
+      background: rgba(168, 85, 247, 0.15);
+      border-left: 4px solid #a855f7;
+      border-radius: 6px;
+      font-size: 14px;
+      max-width: 500px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Fluid Typography</h1>
+  <p>Resize your browser window. Notice how the heading smoothly grows and shrinks as the viewport changes. No breakpoints needed.</p>
+  <div class="info">
+    <strong>clamp(min, preferred, max)</strong> clamps the value between a minimum and maximum. <code>clamp(2rem, 8vw, 6rem)</code> means: never smaller than 2rem, never larger than 6rem, otherwise 8% of viewport width.
+  </div>
+</body>
+</html>
